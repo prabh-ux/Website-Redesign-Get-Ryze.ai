@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+.marquee{
+ display: flex;
+  width: max-content;
+ 
+ animation: scroll 25s linear infinite;
+ will-change: transform;
+
+}
+
+
+@keyframes scroll{
+
+from {
+
+    transform: translate3d(0%, 0, 0);
+  }to {
+    transform: translate3d(-50%, 0, 0);
+  }
+
+
+}
