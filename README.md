@@ -1,16 +1,83 @@
-# React + Vite
+Get-Ryze.ai — Website Redesign
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a complete redesign of Get-Ryze.ai, focused on improving clarity, usability, and modern SaaS branding.
+The redesign includes the homepage and two inner pages: Case Studies and Our Story (About Us).
 
-Currently, two official plugins are available:
+The goal was to clearly communicate Ryze’s value proposition while delivering a clean, scalable, and mobile-first user experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+✨ Pages Redesigned
 
-## React Compiler
+Homepage
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Clear hero messaging
 
-## Expanding the ESLint configuration
+Strong call-to-actions
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Feature highlights and value communication
+
+Case Studies
+
+Structured storytelling
+
+Metrics-driven results
+
+Easy navigation between studies
+
+Our Story (About Us)
+
+Narrative-focused layout
+
+Brand personality and trust
+
+Visual storytelling with imagery
+
+🎯 Key Improvements
+
+Modern SaaS-style layout and typography
+
+Improved visual hierarchy and spacing
+
+Clear CTAs (Book a Demo, Get Started)
+
+Fully responsive and mobile-friendly
+
+Consistent branding and color usage
+
+Smooth navigation and page transitions
+
+🧱 Modular Structure
+
+The site is built using reusable, section-based components, including:
+
+Header / Navigation
+
+Hero Section
+
+Features
+
+Case Studies
+
+Testimonials
+
+Footer
+
+This modular approach makes the design easy to scale, maintain, and update in the future.
+
+🛠 Tech Stack
+
+React
+
+React Router
+
+Tailwind CSS
+
+Vite
+
+🌐 Live Demo
+
+🔗 Live Website: (Add your deployed link here)
+🔗 GitHub Repository: (This repository)
+
+📌 Notes
+
+This project was completed as a design and front-end exercise with a focus on real-world SaaS usability, not just visuals.
